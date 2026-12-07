@@ -14,6 +14,23 @@ Musenatix adalah aplikasi Android untuk mengelola beberapa akun Muse dari satu a
 - Avatar khusus per slot
 - Halaman Akun, Monitor, Sesi, dan Pengaturan
 
+## Fitur Versi Pro
+
+Versi di repo ini adalah Musenatix multiaccount. Fitur berikut ada di versi Pro:
+
+- Muse Talk tim
+- Ruangan divisi
+- Mention @nama
+- Polling
+- Approval Izin
+- Stok Konten
+- Transfer Skill
+- Daftar Skill
+- Statistik aktivitas tim
+- Proxy manual per akun dan semua akun
+- VPN dan Cek IP
+- Update langsung dari aplikasi
+
 ## Unduh
 
 Unduh APK terbaru dari halaman Releases repo ini, lalu pasang di Android. Android mungkin meminta izin memasang aplikasi dari sumber ini, izinkan untuk melanjutkan.
