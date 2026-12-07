@@ -1,6 +1,6 @@
 # Musenatix
 
-![Musenatix](thumbnail.jpg)
+![Musenatix](musenatix.jpg)
 
 Semua akun Muse dalam satu tempat.
 
