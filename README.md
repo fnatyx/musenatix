@@ -18,6 +18,7 @@ Musenatix adalah aplikasi Android untuk mengelola beberapa akun Muse dari satu a
 
 Musenatix Free di repo ini adalah versi multiaccount. Update yang ada di dalamnya:
 
+- Pilihan bahasa Indonesia dan Inggris di Pengaturan
 - Tanda akun sedang bekerja
 - Mode jaga slot tetap hidup
 - Tombol Fitur Versi Pro di halaman Muse Talk yang terkunci
