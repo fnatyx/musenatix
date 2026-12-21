@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://drive.usercontent.google.com/download?id=1Ti9j5ChBdOOc-8pdbo9kR622neEUFRD9&export=download&confirm=t",
-  "notes": "Perbaikan aktivasi otomatis dan key manual, plus tombol Cek Update di Pengaturan."
+  "notes": "Proxy Global Semua Akun di Koneksi, plus perbaikan Grid Akun gagal dibuka saat ganti akun."
 }
